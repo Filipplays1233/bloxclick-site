@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BloxClick — Roblox Thumbnail Analyzer</title>
+<meta name="description" content="Compare Roblox thumbnails at phone size, check contrast and detail, and find the next edit to make before publishing.">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="lilita.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="ort.wasm.min.js"></script><script defer src="vision.js"></script><script defer src="genre.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><nav class="wrap" aria-label="Main">
+<a class="brand" href="#main"><img src="icon.svg" alt="" width="34" height="34">Blox<span>Click</span></a>
+<div class="links"><a href="#findings">Findings</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<a class="button primary small" href="#analyze">Try for free</a>
+</nav></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div class="pitch">
+<h1>Make Roblox thumbnails <em>that click.</em></h1>
+<div><p>Drop in a draft and see what players might miss, compared with games in your genre. You get specific edits to make next.</p>
+<div class="actions"><a class="button primary" href="#analyze">Analyze my thumbnail</a><button type="button" id="sample">View full sample report</button></div>
+<p class="note">3 free analyses. No account or card needed.</p></div>
+</div>
+<div class="demo">
+<div class="stage">
+<div class="views" id="hero-views" role="group" aria-label="Sample thumbnail view"></div>
+<div class="shot"><img src="sample.webp" id="example" width="1440" height="810" alt="Blocky avatar fleeing a giant lava monster over a volcanic obstacle course"><div class="pins" id="hero-pins" aria-hidden="true"></div></div>
+<div class="scoreline"><strong id="total">–</strong><span>out of 100<br>appeal score</span></div>
+</div>
+<aside class="advice" aria-label="Suggested edits for the sample thumbnail">
+<h2>Do these edits next</h2>
+<ol class="edits" id="hero-edits"></ol>
+</aside>
+</div>
+</div></section>
+
+<section class="player"><div class="wrap">
+<div class="intro"><h2>See it like a player</h2><p>You design at 1920 pixels wide. Players meet it at the size of a sticker, next to everything else they could tap.</p></div>
+<div class="sizes">
+<figure class="desktop"><div class="feed"><img class="yours" src="sample.webp" alt="Sample thumbnail at large tile size" loading="lazy"><img src="art-crystal.webp" alt="" loading="lazy"></div><figcaption><b>Home, large tile</b>384 × 216. The face and the threat both read.</figcaption></figure>
+<figure class="phone"><div class="feed"><img class="yours" src="sample.webp" alt="Sample thumbnail at phone tile size" loading="lazy"><img src="art-ice.webp" alt="" loading="lazy"><img src="art-pixel.webp" alt="" loading="lazy"><img src="art-violet.webp" alt="" loading="lazy"><img src="art-drop.webp" alt="" loading="lazy"><img src="art-core.webp" alt="" loading="lazy"></div><figcaption><b>Home, phone tile</b>192 × 108. The small platforms start to disappear.</figcaption></figure>
+<figure class="square"><div class="feed"><img class="yours" src="sample.webp" alt="Sample thumbnail cropped to a square tile" loading="lazy"><img src="art-planet.webp" alt="" loading="lazy"></div><figcaption><b>Discover and search, square tile</b>150 × 150. Square spots use your icon. Reuse the thumbnail there and the crop cuts the story.</figcaption></figure>
+</div>
+<p class="fine">Typical sizes. Exact tiles vary by device and Roblox layout.</p>
+</div></section>
+
+<section class="analyzer" id="analyze" aria-labelledby="analyze-title"><div class="wrap">
+<div class="intro"><h2 id="analyze-title">Analyze your thumbnails</h2><p>Compare up to three drafts at once. Images stay on your device.</p></div>
+<div class="panel" id="tool"></div>
+<div id="results" tabindex="-1"></div>
+</div></section>
+
+<section class="findings" id="findings"><div class="wrap">
+<div class="intro"><h2>What top games do</h2><p>We measured 4,425 thumbnails from 1,000 Roblox games, split evenly across four player-count bands.</p></div>
+<div class="facts">
+<article class="wide"><h3>The biggest games use fewer words</h3><p>Average share of each game’s thumbnails with text our reader could detect, by players online.</p>
+<div class="chart" role="img" aria-label="Thumbnails with detected text: 62% for games with 0 to 19 players, 70% for 20 to 99, 61% for 100 to 999, and 55% for 1,000 or more.">
+<div title="0–19 players: 61.9% (250 games)"><span>0–19</span><i style="width:61.9%"></i><b>62%</b></div>
+<div title="20–99 players: 69.6% (250 games)"><span>20–99</span><i style="width:69.6%"></i><b>70%</b></div>
+<div title="100–999 players: 60.9% (250 games)"><span>100–999</span><i style="width:60.9%"></i><b>61%</b></div>
+<div class="top" title="1,000+ players: 55.1% (250 games)"><span>1,000+</span><i style="width:55.1%"></i><b>55%</b></div>
+</div></article>
+<article><strong class="big">Half</strong><h3>of the words don’t survive the shrink</h3><p>Our reader still recognized only 48% of detected words at 192 × 108. If a word matters, make it huge or let the picture say it.</p></article>
+<article><strong class="big">48–49%</strong><h3>color saturation in every band</h3><p>Small games are already as colorful as big ones. Turning up the saturation alone is unlikely to set you apart.</p></article>
+</div>
+<p class="fine">Snapshot from 20 December 2026, 250 games per band. Player counts show popularity, not clicks, so treat these as patterns to test.</p>
+</div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+<h2>Start with three free analyses</h2>
+<div class="plans"><article class="free"><h3>Free</h3><strong class="price">$0</strong><p>3 analyses on this browser. Compare up to three drafts per analysis and get a visual report for each.</p><a class="button dark" href="#analyze">Try for free</a></article>
+<article><h3>Pro <small>Coming soon</small></h3><strong class="price">$7.99 <small>/ month</small></strong><p>Planned for creators who test every update. Keep your reports, track revisions and compare results across releases.</p></article></div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap"><h2>Before you upload</h2><div>
+<details><summary>How does the AI review my thumbnail?</summary><p>CLIP compares the image with 24 reference thumbnails and descriptions across eight genres. U²-Net estimates the main subject. Select a target genre for a focused review or let BloxClick suggest one. A weak match means the scene may need human interpretation.</p></details>
+<details><summary>How is the appeal score calculated?</summary><p>Gameplay and curiosity (30%) use similarity to action and reward descriptions. Composition (25%) checks subject size and separation. Mobile readability (20%) combines framing and small-scale contrast. Color and contrast (15%) measure brightness spread and color intensity. Genre fit and originality (10%) use scene and reference similarity, with a penalty for very close visual matches.</p><p>The weights are editorial estimates. The reference set comes from an October 2026 review of 429 Roblox thumbnails. That review recorded concurrent players, with no thumbnail-level click data. The findings on this page come from a separate, larger snapshot taken in December 2026. A high score is a reason to test a draft.</p></details>
+<details><summary>Does BloxClick predict clicks?</summary><p>The score describes image properties. Use Roblox thumbnail personalization to measure qualified play-through with real players. The heatmap highlights local contrast, which is an approximation of visual emphasis.</p></details>
+<details><summary>What counts as one analysis?</summary><p>One completed report for a batch of one to three images uses one free analysis. Opening the sample is always free. Your three uses are tracked in this browser.</p></details>
+<details><summary>What files can I upload?</summary><p>Use PNG, JPEG or WebP up to 10 MB per image. A 1920 × 1080 landscape image fits the Roblox Home thumbnail format.</p></details>
+</div></div></section>
+</main>
+<div class="ribbon" aria-hidden="true"><img src="art-comic.webp" alt="" loading="lazy"><img src="art-planet.webp" alt="" loading="lazy"><img src="art-drop.webp" alt="" loading="lazy"><img src="art-crystal.webp" alt="" loading="lazy"><img src="art-pixel.webp" alt="" loading="lazy"><img src="art-core.webp" alt="" loading="lazy"><img src="art-ice.webp" alt="" loading="lazy"><img src="art-violet.webp" alt="" loading="lazy"></div>
+<footer><div class="wrap">
+<div><a class="brand" href="#main"><img src="icon.svg" alt="" width="34" height="34">Blox<span>Click</span></a><p>Independent tool for Roblox creators. Not affiliated with Roblox Corporation.</p></div>
+<div><h3>Site</h3><a href="#analyze">Analyzer</a><a href="#findings">Findings</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<div><h3>Open-source licenses</h3><a href="clip-license.txt">CLIP</a><a href="u2net-license.txt">U²-Net</a><a href="ort-license.txt">ONNX Runtime</a><a href="lilita-license.txt">Lilita One</a></div>
+</div></footer>
+</body></html>

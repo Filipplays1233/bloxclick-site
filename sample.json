@@ -1,0 +1,33 @@
+{
+ "score": 77,
+ "values": [
+  67,
+  81,
+  83,
+  87,
+  70
+ ],
+ "item": {
+  "genre": "Obby & escape",
+  "name": "Speed Keyboard Escape",
+  "url": "https://www.roblox.com/games/95082159892680/",
+  "observation": "Rainbow trail avatar over giant keyboards and candy-colored obstacles.",
+  "idea": "a character running away from danger across an obstacle course",
+  "tip": "Show the next safe landing beyond the hazard. Leave a gap between the feet and the platform so the jump reads immediately."
+ },
+ "ambiguous": false,
+ "edits": [
+  [
+   "Separate the outline · middle right",
+   "Add a thin dark navy rim just along this part of the subject. 39% of sampled edges here have a small brightness difference from the background, so the outline can disappear when shrunk."
+  ],
+  [
+   "Simplify the top left",
+   "Try softening the orange background in this area with a 4–6 px blur at 1920 × 1080. It has the busiest background texture and at least as much fine detail as the subject. Keeping the silhouette sharp will help it stand out."
+  ],
+  [
+   "Keep the framing",
+   "The detected subject covers about 25% of the frame, centered at the middle right. Keep that scale in the next draft and change only the background treatment so you can judge the effect on readability."
+  ]
+ ]
+}
