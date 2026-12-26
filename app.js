@@ -82,7 +82,7 @@ function editList(edits) {
 }
 
 function viewSwitch(container, change) {
-  for (const mode of ['Original','AI subject','Heatmap']) {
+  for (const mode of ['Original','Main subject','Heatmap']) {
     const button = document.createElement('button')
     button.type = 'button'
     button.textContent = mode
@@ -95,7 +95,7 @@ function viewSwitch(container, change) {
   }
 }
 function sourceFor(item, mode) {
-  if (mode==='AI subject') return item.review.subject
+  if (mode==='Main subject') return item.review.subject
   if (mode!=='Heatmap') return item.image.src
   if (!item.map) {
     const canvas = document.createElement('canvas')
